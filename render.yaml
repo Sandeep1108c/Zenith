@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: zenith-deep-research
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: CHROMA_PERSIST_DIR
+        value: ./chroma_db
+      - key: MAX_SEARCH_DEPTH
+        value: "3"

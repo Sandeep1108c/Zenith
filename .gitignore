@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Vector Store & Generated Reports
+chroma_db/
+research_report.md
+research_report.pdf
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
