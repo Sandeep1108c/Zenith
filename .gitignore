@@ -1,5 +1,7 @@
 # Environment & Secrets
 .env
+.env.*
+!.env.example
 
 # Python artifacts
 __pycache__/
@@ -12,6 +14,14 @@ venv/
 chroma_db/
 research_report.md
 research_report.pdf
+
+# Internal Design Prototyping & Legacy Files (kept local, hidden from public repo)
+stitch_design/
+stitch_sync.py
+.streamlit/
+app.py
+src/ui_components.py
+test_api.py
 
 # IDE & OS
 .vscode/
